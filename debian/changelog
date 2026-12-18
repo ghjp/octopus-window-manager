@@ -1,3 +1,7 @@
+octopus (1.1.0-1) unstable; urgency=medium
+
+  * Removed tool octopus_setbg
+
 octopus (1.0.2-2) unstable; urgency=medium
 
   * Added support for _NET_REQUEST_FRAME_EXTENTS root message
