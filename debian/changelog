@@ -2,6 +2,8 @@ octopus (1.1.0-1) unstable; urgency=medium
 
   * Removed tool octopus_setbg
 
+ -- Dr. Johann Pfefferl <pfefferl@gmx.net>  Sat, 19 Dec 2026 15:30:07 +0200
+
 octopus (1.0.2-2) unstable; urgency=medium
 
   * Added support for _NET_REQUEST_FRAME_EXTENTS root message
